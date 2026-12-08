@@ -1,0 +1,7 @@
+keys/
+bin/
+source/Secrets.mc
+# Kosugi / Roboto から生成するビットマップフォント（tools/mkfont.swift で再生成）
+resources/fonts/bubble_*.fnt
+resources/fonts/bubble_*.png
+.DS_Store

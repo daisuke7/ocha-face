@@ -1,0 +1,7 @@
+<fonts>
+    <!-- 生成手順は README の「吹き出しフォント」 -->
+    <!-- Kosugi Regular 18px。ASCII + JIS X 0208 非漢字 + 第1水準漢字 -->
+    <font id="BubbleJp" filename="bubble_jp.fnt" antialias="true"/>
+    <!-- Roboto Regular 18px。ASCII + … のみ（英文だけのセリフ用） -->
+    <font id="BubbleEn" filename="bubble_en.fnt" antialias="true"/>
+</fonts>
