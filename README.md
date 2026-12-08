@@ -4,6 +4,8 @@ Muse アバター「おちゃ」を大きく表示するウォッチフェイス
 
 アバター画像（`resources/drawables/` の `ocha.png`・`launcher_icon.png`・`working/w00〜w47.png`）は Muse（Meta AI）で生成。権利は主張しない。
 
+コードは MIT License（`LICENSE`）。
+
 レイアウト（390×390 前提、定数は `OchaFaceView.mc` 冒頭）:
 
 - 上部: 心拍・歩数（y=34）
@@ -30,6 +32,15 @@ Muse アバター「おちゃ」を大きく表示するウォッチフェイス
   | png | 3,888,172 bytes |
 
   jpg は SDK ドキュメント（Core_Topics/Resources.html「Bitmap Packing Formats」）で「fast to load」、png は「Slowest to load」。毎フレーム `loadResource` するので jpg を選んだ。
+
+## Connect IQ SDK の用意
+
+[Connect IQ の公式サイト](https://developer.garmin.com/connect-iq/overview/) から SDK Manager をダウンロードし、SDK Manager で次を入れる:
+
+- SDK（このリポジトリは 9.3.0 で確認）
+- Devices タブで vívoactive 5。デバイスと一緒にシミュレータ用フォント（Kosugi・Roboto）が `~/Library/Application Support/Garmin/ConnectIQ/Fonts/` に入り、吹き出しフォントの生成に使う
+
+下のコマンド例の `SDK=` は、SDK Manager が入れた `~/Library/Application Support/Garmin/ConnectIQ/Sdks/` 以下の実際のフォルダ名に合わせる。
 
 ## ビルド
 
