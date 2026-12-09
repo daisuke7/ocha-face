@@ -2,6 +2,8 @@
 
 Muse アバター「おちゃ」を大きく表示するウォッチフェイス。サーバーから取得したセリフを吹き出しで表示し、表示中はおちゃがアニメーションする。
 
+解説記事（Zenn）: [Muse CharmっぽくアバターをGarminで出してみた](https://zenn.dev/daisuke7/articles/95d0107862f93c)
+
 アバター画像（`resources/drawables/` の `ocha.png`・`launcher_icon.png`・`working/w00〜w47.png`）は Muse（Meta AI）で生成。権利は主張しない。
 
 コードは MIT License（`LICENSE`）。
